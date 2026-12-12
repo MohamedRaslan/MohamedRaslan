@@ -1,6 +1,8 @@
-[![Profile views](https://komarev.com/ghpvc/?username=mohamedraslan&label=PROFILE+VIEWS&color=blue&style=for-the-badge)](https://komarev.com/ghpvc/?username=mohamedraslan)
-![GitHub stars](https://img.shields.io/github/stars/mohamedraslan?affiliations=OWNER%2CORGANIZATION_MEMBER&label=GitHub%20Stars&style=for-the-badge)
-![GitHub followers](https://img.shields.io/github/followers/mohamedraslan?label=GitHub%20Followers&style=for-the-badge)
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=mohamedraslan"><img src="https://komarev.com/ghpvc/?username=mohamedraslan&label=PROFILE+VIEWS&color=blue&style=for-the-badge" alt="Profile views" /></a>
+  <img src="https://img.shields.io/github/stars/mohamedraslan?affiliations=OWNER%2CORGANIZATION_MEMBER&label=GitHub%20Stars&style=for-the-badge" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/followers/mohamedraslan?label=GitHub%20Followers&style=for-the-badge" alt="GitHub followers" />
+</p>
 
 <h1 align="center">Hi, I'm Mohamed Raslan</h1>
 
@@ -9,7 +11,6 @@
   <a href="https://github.com/MohamedRaslan" target="_blank" rel="noopener noreferrer"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
   <a href="mailto:mohamedraslang@gmail.com?subject=%5BGitHub%5D%20Hello%20Mohamed"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="https://www.cake.me/mohamedRaslan" target="_blank" rel="noopener noreferrer"><img alt="Resume" src="https://img.shields.io/badge/Resume-FF6F61?style=flat-square&logo=readme&logoColor=white" /></a>
-  <a href="https://mohamedraslan.github.io/" target="_blank" rel="noopener noreferrer"><img alt="Website" src="https://img.shields.io/badge/Website-4B32C3?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 </p>
 
 <p align="center">
@@ -17,9 +18,9 @@
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/mohamedalyraslan/" target="_blank" rel="noopener noreferrer">
-  <img src="./Assets/ExploreThings.gif" alt="Mohamed Raslan exploring technology and automation" width="100%" />
-</a>
+  <a href="https://mohamedraslan.github.io/" target="_blank" rel="noopener noreferrer">
+    <img src="./Assets/portfolio-banner.svg" alt="Mohamed Raslan — Click to visit my portfolio" width="100%" />
+  </a>
 </p>
 
 <p align="center">
@@ -55,51 +56,13 @@
 
 ---
 
-<table>
+<table align="center">
   <tr>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedraslan&exclude_repo=UR10PickAndPlace&layout=compact&theme=github_dark&langs_count=8&hide_border=true" alt="Mohamed Raslan top languages" />
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedraslan&exclude_repo=UR10PickAndPlace&layout=compact&theme=github_dark&langs_count=8&hide_border=true" alt="Mohamed Raslan top languages" width="100%" />
     </td>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=mohamedraslan&theme=github_dark&show_icons=true&count_private=true&hide_border=true" alt="Mohamed Raslan GitHub stats" />
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=mohamedraslan&theme=github_dark&show_icons=true&count_private=true&hide_border=true" alt="Mohamed Raslan GitHub stats" width="100%" />
     </td>
   </tr>
 </table>
-
-### Featured Work
-
-<p>
-  <a href="https://github.com/MohamedRaslan/pytest-qatouch">
-    <img src="https://svg.bookmark.style/api?url=https://github.com/MohamedRaslan/pytest-qatouch&amp;mode=dark&amp;style=horizontal" alt="pytest-qatouch repository card" width="100%" />
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/TestMECA/UTasks">
-    <img src="https://svg.bookmark.style/api?url=https://github.com/TestMECA/UTasks&amp;mode=dark&amp;style=horizontal" alt="UTasks repository card" width="100%" />
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/MohamedRaslan/UR10PickAndPlace">
-    <img src="https://svg.bookmark.style/api?url=https://github.com/MohamedRaslan/UR10PickAndPlace&amp;mode=dark&amp;style=horizontal" alt="UR10 Pick And Place repository card" width="100%" />
-  </a>
-</p>
-
-<details>
-<summary><b>What I Do & Highlights</b></summary>
-
-### What I Do
-
-- Build quality workflows across web, desktop, APIs, and CI/CD.
-- Explore testing tools, AI ideas, DevOps, and automation patterns.
-- Build practical QA tools, examples, and playgrounds.
-
-### Professional Highlights
-
-- Software testing across manual, API, automation, web, and desktop.
-- ISTQB certified: CTFL, CTFL-AT, and CTFL-MAT.
-- Open-source maintainer of [pytest-qatouch](https://github.com/MohamedRaslan/pytest-qatouch).
-- Builder of [UTasks](https://github.com/TestMECA/UTasks), a practical testing app.
-
-</details>
