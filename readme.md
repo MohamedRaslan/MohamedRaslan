@@ -5,10 +5,11 @@
 <h1 align="center">Hi, I'm Mohamed Raslan</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohamedalyraslan/" target="_blank" rel="noopener noreferrer"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Mohamed%20Raslan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:mohamedraslang@gmail.com?subject=%5BGitHub%5D%20Hello%20Mohamed"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.cake.me/mohamedRaslan" target="_blank" rel="noopener noreferrer"><img alt="Cake resume" src="https://img.shields.io/badge/Cake-Resume-FF6F61?style=flat-square&logo=readme&logoColor=white" /></a>
-  <a href="https://mohamedraslan.github.io/" target="_blank" rel="noopener noreferrer"><img alt="Portfolio website" src="https://img.shields.io/badge/Website-mohamedraslan.github.io-4B32C3?style=flat-square&logo=astro&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/mohamedalyraslan/" target="_blank" rel="noopener noreferrer"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/MohamedRaslan" target="_blank" rel="noopener noreferrer"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="mailto:mohamedraslang@gmail.com?subject=%5BGitHub%5D%20Hello%20Mohamed"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.cake.me/mohamedRaslan" target="_blank" rel="noopener noreferrer"><img alt="Resume" src="https://img.shields.io/badge/Resume-FF6F61?style=flat-square&logo=readme&logoColor=white" /></a>
+  <a href="https://mohamedraslan.github.io/" target="_blank" rel="noopener noreferrer"><img alt="Website" src="https://img.shields.io/badge/Website-4B32C3?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 </p>
 
 <p align="center">
